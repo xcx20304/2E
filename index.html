@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>元素連結 (Elemental Connections)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <header>
+            <h1>元素連結</h1>
+            <p>拖放元素來創造新東西！</p>
+        </header>
+        <div id="main-area">
+            <div id="elements-panel">
+                <h2>已發現元素 (<span id="discovered-count">0</span>/<span id="total-count">0</span>)</h2>
+                <div id="element-list"></div>
+            </div>
+            <div id="workspace">
+                <div id="workspace-canvas">
+                    <div class="placeholder">將元素拖到這裡</div>
+                </div>
+                <button id="clear-workspace">清空畫布</button>
+            </div>
+        </div>
+        <div id="notification-area"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
